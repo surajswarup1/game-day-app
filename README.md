@@ -1,6 +1,6 @@
 # Game Day 🏀
 
-A small web app (that installs on an iPhone Home Screen) which shows **today's game time and TV channel** for five college basketball teams, answers simple questions about their schedules, and sends a **push notification each morning** when any of them play.
+A web app (that installs on an iPhone Home Screen) which shows **today's game time and TV channel** for five college basketball teams, answers simple questions about their schedules, and sends a **push notification each morning** when any of them play.
 
 **Teams tracked:** USC Men's, USC Women's, Gonzaga Men's, Duke Men's, UConn Men's Basketball.
 
